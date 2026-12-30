@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F0A030&height=180&section=header&text=DeepakFolio&fontSize=56&fontColor=0A0A0A&animation=fadeIn" width="100%" alt="DeepakFolio" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F0A030&height=180&section=header&text=Deepakportfolio&fontSize=56&fontColor=0A0A0A&animation=fadeIn" width="100%" alt="Deepakportfolio" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F0A030&center=true&vCenter=true&width=600&lines=Full+Stack+Portfolio;React+%2B+Express+%2B+MongoDB;Built+by+Deepak+Kumar" alt="Typing animation" />
 
